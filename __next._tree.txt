@@ -3,4 +3,4 @@
 :HL["/noorband/_next/static/media/martel_sans_latin_400_normal-s.p.3tmhmfz3fju3w.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/noorband/_next/static/media/martel_sans_latin_600_normal-s.p.42e5uzir4ig3q.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 1:[["children",{"s":"__PAGE__","h":128}]]
-0:{"b":"tVgRJQ4IwxhWPYqIM17CH","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"VxUk91lCLPIYAYJFKzed7","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
