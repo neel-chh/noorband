@@ -1,4 +1,4 @@
 :HL["/noorband/_next/static/chunks/21jy6f9f8d7-n.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":64,"c":"$Q2"}]]
-0:{"b":"o1F2VKwWMoXgXxZv8Hj42","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"MHmD78B_e16uIaS3IVqLm","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
