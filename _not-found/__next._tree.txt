@@ -1,4 +1,4 @@
-:HL["/noorband/_next/static/chunks/1sf0l8ww41kja.css","style"]
+:HL["/noorband/_next/static/chunks/287qzikpj7z14.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":64,"c":"$Q2"}]]
-0:{"b":"XPfKzh9VMaRBZ-7-3tgJF","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"uq-167mt3i3UG_f834U-m","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
